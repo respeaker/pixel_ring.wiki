@@ -38,4 +38,3 @@ ctrl_transfer(usb.util.CTRL_OUT | usb.util.CTRL_TYPE_VENDOR | usb.util.CTRL_RECI
 |   0x21  | [r1, g1, b1, 0, r2, g2, b2, 0] | 设置颜色，有两种颜色可设置                                      |
 |   0x22  |            [vad_led]           | 设置中间的 LED: 0 - 熄灭；1 - 常亮；其它 - 根据 VAD 变化        |
 |   0x23  |            [volume]            | 显示音量，音量范围为 0 ~ 12                                     |
-|   0x24  |            [pattern]           | 设置模型，0 - 跟 Google Home 一样；其它 - 跟 Echo 类似          |
