@@ -40,7 +40,6 @@ We only need to care about `command` 和 `data`:
 |   0x21  | [r1, g1, b1, 0, r2, g2, b2, 0] | set color palette                                               |
 |   0x22  |            [vad_led]           | set center LED: 0 - off, 1 - on, else - depends on VAD          |
 |   0x23  |            [volume]            | show volume, range: 0 ~ 12                                      |
-|   0x24  |            [pattern]           | set pattern, 0 - Google Home pattern, elf - Echo pattern        |
 
 
 + VAD - Voice Activity Detection
